@@ -1,51 +1,44 @@
-# 🌿 Habitly
+# Habitly
 
-### Calm habits. Clear money.
+<div align="center">
 
-A native Android app that combines a gentle habit tracker with a simple personal finance log, in one quiet, Material 3 experience.
+**Calm habits. Clear money.**
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Material 3](https://img.shields.io/badge/Material%203-757575?style=for-the-badge&logo=materialdesign&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+An Android app concept that combines habit tracking with personal finance insights in one clean, Material 3 experience.
 
-![Top language](https://img.shields.io/github/languages/top/YOUR_USERNAME/habitly?style=flat-square&color=7F52FF)
-![Languages count](https://img.shields.io/github/languages/count/YOUR_USERNAME/habitly?style=flat-square)
-![Repo size](https://img.shields.io/github/repo-size/YOUR_USERNAME/habitly?style=flat-square)
-![Last commit](https://img.shields.io/github/last-commit/YOUR_USERNAME/habitly?style=flat-square)
-![License](https://img.shields.io/github/license/YOUR_USERNAME/habitly?style=flat-square)
-![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
+[![Material 3](https://img.shields.io/badge/Material%203-757575?style=for-the-badge&logo=materialdesign&logoColor=white)](https://m3.material.io/)
 
 </div>
 
 ---
 
-## ✨ Overview
+## About the project
 
-Most habit apps nag and most budget apps overwhelm. **Habitly** keeps both simple:
+Habitly is being developed as a quiet alternative to crowded habit and budgeting apps. The goal is to make daily routines and everyday money management feel simple, approachable, and consistent.
 
-- ✅ Check off routines with a single tap and watch streaks grow without pressure.
-- 💸 Log income and expenses in seconds and see where your month stands at a glance.
-- 🔔 Get gentle reminders at the exact times you choose.
-- 🎨 Enjoy a native look with dynamic color and light, dark or system themes.
+| Habits | Finance |
+| --- | --- |
+| Daily check-offs and streaks | Income and expense entries |
+| Habit details and completion history | Month balance and spending overview |
+| Personalized reminders | Category-based transaction summaries |
 
-<div align="center">
-<img src="screenshots/02-home.png" width="230" alt="Home dashboard" />
-<img src="screenshots/03-habits-today.png" width="230" alt="Today's habits" />
-<img src="screenshots/06-transactions.png" width="230" alt="Transactions" />
-<img src="screenshots/08-finance-summary.png" width="230" alt="Monthly summary" />
-</div>
+## Screenshots
 
-## 📱 Screenshots
-
-### Onboarding
+### Welcome and onboarding
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/01-onboarding-habits.png" width="220" alt="Onboarding: build calm daily habits" /><br /><sub>Calm daily habits</sub></td>
-    <td align="center"><img src="screenshots/01b-onboarding-money.png" width="220" alt="Onboarding: simple money clarity" /><br /><sub>Simple money clarity</sub></td>
-    <td align="center"><img src="screenshots/01c-onboarding-reminders.png" width="220" alt="Onboarding: gentle daily reminders" /><br /><sub>Gentle daily reminders</sub></td>
+    <td align="center"><img src="screenshots/00.%20Splash%20Screen%20(Light).png" width="220" alt="Light splash screen" /><br /><sub>Splash screen</sub></td>
+    <td align="center"><img src="screenshots/01.%20Onboarding%20(Light).png" width="220" alt="Light onboarding screen" /><br /><sub>Build calm habits</sub></td>
+    <td align="center"><img src="screenshots/01b.%20Onboarding%20%E2%80%94%20Money%20Clarity.png" width="220" alt="Money clarity onboarding" /><br /><sub>Money clarity</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/01c.%20Onboarding%20%E2%80%94%20Daily%20Reminders.png" width="220" alt="Daily reminders onboarding" /><br /><sub>Gentle reminders</sub></td>
+    <td align="center"><img src="screenshots/00.%20Splash%20Screen%20(Dark).png" width="220" alt="Dark splash screen" /><br /><sub>Dark splash</sub></td>
+    <td align="center"><img src="screenshots/01.%20Onboarding%20(Dark).png" width="220" alt="Dark onboarding screen" /><br /><sub>Dark onboarding</sub></td>
   </tr>
 </table>
 
@@ -53,14 +46,19 @@ Most habit apps nag and most budget apps overwhelm. **Habitly** keeps both simpl
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/02-home.png" width="220" alt="Home dashboard" /><br /><sub>Home dashboard</sub></td>
-    <td align="center"><img src="screenshots/03-habits-today.png" width="220" alt="Today's habits" /><br /><sub>Today's habits</sub></td>
-    <td align="center"><img src="screenshots/02b-all-habits.png" width="220" alt="All habits" /><br /><sub>All habits</sub></td>
+    <td align="center"><img src="screenshots/02.%20Home%20Dashboard%20(Light).png" width="220" alt="Light home dashboard" /><br /><sub>Home dashboard</sub></td>
+    <td align="center"><img src="screenshots/03.%20Habits%20Today%20(Light).png" width="220" alt="Today's habits in light theme" /><br /><sub>Today's habits</sub></td>
+    <td align="center"><img src="screenshots/03b.%20All%20Habits%20(Light).png" width="220" alt="All habits in light theme" /><br /><sub>All habits</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/05-habit-detail.png" width="220" alt="Habit detail with streaks" /><br /><sub>Habit detail and streaks</sub></td>
-    <td align="center"><img src="screenshots/04-new-habit.png" width="220" alt="Create a new habit" /><br /><sub>Create or edit a habit</sub></td>
-    <td></td>
+    <td align="center"><img src="screenshots/02.%20Home%20Dashboard%20(Dark).png" width="220" alt="Dark home dashboard" /><br /><sub>Home dashboard</sub></td>
+    <td align="center"><img src="screenshots/03.%20Habits%20Today%20(Dark).png" width="220" alt="Today's habits in dark theme" /><br /><sub>Today's habits</sub></td>
+    <td align="center"><img src="screenshots/05.%20Habit%20Detail%20(Light).png" width="220" alt="Habit detail" /><br /><sub>Habit detail</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/Edit%20Habit%20(Light).png" width="220" alt="Edit habit" /><br /><sub>Edit habit</sub></td>
+    <td align="center"><img src="screenshots/05.%20Habit%20Detail%20(Dark).png" width="220" alt="Habit detail in dark theme" /><br /><sub>Progress and streaks</sub></td>
+    <td align="center"><img src="screenshots/02b.%20All%20Habits%20(Dark).png" width="220" alt="All habits in dark theme" /><br /><sub>All habits</sub></td>
   </tr>
 </table>
 
@@ -68,14 +66,14 @@ Most habit apps nag and most budget apps overwhelm. **Habitly** keeps both simpl
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/06-transactions.png" width="220" alt="Transactions list" /><br /><sub>Transactions</sub></td>
-    <td align="center"><img src="screenshots/07-add-transaction.png" width="220" alt="Add transaction sheet" /><br /><sub>Quick add sheet</sub></td>
-    <td align="center"><img src="screenshots/08-finance-summary.png" width="220" alt="Monthly summary" /><br /><sub>Monthly summary</sub></td>
+    <td align="center"><img src="screenshots/02c.%20Month%20Balance%20(Light).png" width="220" alt="Month balance in light theme" /><br /><sub>Month balance</sub></td>
+    <td align="center"><img src="screenshots/02d.%20Add%20Entry%20%E2%80%94%20Month%20Balance%20(Light).png" width="220" alt="Add entry in light theme" /><br /><sub>Add entry</sub></td>
+    <td align="center"><img src="screenshots/02e.%20Add%20Income%20%E2%80%94%20Month%20Balance%20(Light).png" width="220" alt="Add income in light theme" /><br /><sub>Add income</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/02c-month-balance.png" width="220" alt="Month balance" /><br /><sub>Month balance</sub></td>
-    <td align="center"><img src="screenshots/02d-add-expense.png" width="220" alt="Add expense entry" /><br /><sub>Add expense</sub></td>
-    <td align="center"><img src="screenshots/02e-add-income.png" width="220" alt="Add income entry" /><br /><sub>Add income</sub></td>
+    <td align="center"><img src="screenshots/06.%20Transactions%20(Light).png" width="220" alt="Transactions in light theme" /><br /><sub>Transactions</sub></td>
+    <td align="center"><img src="screenshots/07.%20Add%20Transaction%20Sheet%20(Light).png" width="220" alt="Add transaction in light theme" /><br /><sub>Add transaction</sub></td>
+    <td align="center"><img src="screenshots/08.%20Finance%20Summary%20(Light).png" width="220" alt="Finance summary in light theme" /><br /><sub>Finance summary</sub></td>
   </tr>
 </table>
 
@@ -83,103 +81,79 @@ Most habit apps nag and most budget apps overwhelm. **Habitly** keeps both simpl
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/09-settings.png" width="220" alt="Settings" /><br /><sub>Theme, dynamic color, reminders, currency</sub></td>
+    <td align="center"><img src="screenshots/09.%20Settings%20(Light).png" width="220" alt="Settings in light theme" /><br /><sub>Light theme settings</sub></td>
+    <td align="center"><img src="screenshots/09.%20Settings%20(Dark).png" width="220" alt="Settings in dark theme" /><br /><sub>Dark theme settings</sub></td>
   </tr>
 </table>
 
-## 🚀 Features
+## Planned features
 
-| Area | What you get |
+- [ ] Habit creation and editing
+- [ ] Daily completion tracking
+- [ ] Current and best streak calculations
+- [ ] Per-habit reminders
+- [ ] Income and expense tracking
+- [ ] Monthly totals and category summaries
+- [ ] Search and transaction filters
+- [ ] Light, dark, and system themes
+- [ ] Material You dynamic color
+- [ ] Local persistence
+
+## Tech stack
+
+| Area | Technology |
 | --- | --- |
-| **Habits** | One-tap check-off, Today view with All / Remaining / Done filters, daily or weekday frequency, custom icons and accent colors |
-| **Streaks** | Current streak, best streak, 30-day completion rate and a 4-week calendar per habit |
-| **Reminders** | Per-habit reminder time with notification permission handling |
-| **Money** | Income and expense entries with categories, dates and optional notes |
-| **Insights** | Monthly net balance, income vs. spent bar and spending by category |
-| **Search** | Search and filter transactions by All, Expense or Income |
-| **Personalization** | Light, dark and system themes, Material You dynamic color, currency selection |
-
-## 🧰 Tech Stack
-
-> Adjust this table to match what your project actually uses.
-
-| Layer | Technology |
-| --- | --- |
-| Language | [Kotlin](https://kotlinlang.org/) |
-| UI | [Jetpack Compose](https://developer.android.com/jetpack/compose), [Material 3](https://m3.material.io/) |
-| Architecture | MVVM with unidirectional data flow |
-| Async | Kotlin Coroutines and Flow |
-| Local storage | Room (habits, streaks, transactions), DataStore (settings) |
-| Dependency injection | Hilt |
+| Language | Kotlin |
+| UI | Jetpack Compose and Material 3 |
+| Architecture | Domain, data, and presentation packages |
+| Dependency injection | Koin |
 | Navigation | Navigation Compose |
-| Background work | WorkManager / AlarmManager for reminders |
-| Build | Gradle (Kotlin DSL), version catalog |
-| Min SDK | 26 (Android 8.0) |
+| Serialization | kotlinx.serialization |
+| Build system | Gradle Kotlin DSL and version catalog |
+| Android SDK | Min 26, target 37 |
 
-## 🏗️ Architecture
+## Getting started
 
-```text
-app/
-└── src/main/java/com/yourname/habitly/
-    ├── data/          # Room entities, DAOs, repositories, DataStore
-    ├── domain/        # Models and use cases (streaks, monthly totals)
-    ├── ui/
-    │   ├── home/      # Home dashboard
-    │   ├── habits/    # Today, all habits, detail, edit
-    │   ├── finance/   # Transactions, add entry, summary, month balance
-    │   ├── settings/  # Theme, dynamic color, reminders, currency
-    │   └── theme/     # Material 3 colors, typography, shapes
-    ├── notifications/ # Reminder scheduling and receivers
-    └── di/            # Hilt modules
-```
+**Requirements**
 
-## ⚙️ Getting Started
-
-**Requirements:** Android Studio (latest stable), JDK 17, an Android 8.0+ device or emulator.
+- Android Studio with the latest stable Android SDK
+- JDK 17
+- Android 8.0+ device or emulator
 
 ```bash
-# 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/habitly.git
-
-# 2. Open it in Android Studio and let Gradle sync
-
-# 3. Run on a device or emulator
-./gradlew installDebug
+git clone https://github.com/ahmedNaser7/habitly.git
+cd habitly
+./gradlew assembleDebug
 ```
 
-## 🗺️ Roadmap
+Open the project in Android Studio and run the `app` configuration on an emulator or physical device.
 
-- [x] Habit tracking with streaks and reminders
-- [x] Income and expense logging with monthly summary
-- [x] Dark theme and dynamic color
-- [ ] Light theme polish
-- [ ] Home screen widgets
-- [ ] Data export (CSV)
-- [ ] Budgets and category limits
-- [ ] Cloud backup
+## Project structure
 
-## 🤝 Contributing
+```text
+app/src/main/java/com/naserdev/habitly/
+├── data/
+│   └── repository/
+├── domain/
+│   ├── entity/
+│   └── repository/
+├── presentation/
+│   ├── design_system/
+│   └── screens/
+└── MainActivity.kt
+```
 
-Contributions, issues and feature requests are welcome.
+## Contributing
 
-1. Fork the project
-2. Create your branch: `git checkout -b feature/amazing-feature`
-3. Commit your changes: `git commit -m "Add amazing feature"`
-4. Push to the branch: `git push origin feature/amazing-feature`
-5. Open a pull request
+Contributions and feature requests are welcome.
 
-## 📄 License
+1. Fork the repository.
+2. Create a feature branch.
+3. Make focused changes.
+4. Open a pull request.
 
-Distributed under the MIT License. See [`LICENSE`](LICENSE) for details.
+## Author
 
-## 👤 Author
+**Ahmed Naser** ([`@3bnaser`](https://github.com/3bnaser))
 
-**Ahmed Naser** ([@3bnaser](https://github.com/3bnaser))
-
-Portfolio: [ahmednaser7.github.io/protofilio](https://ahmednaser7.github.io/protofilio)
-
-<div align="center">
-
-If you like Habitly, give it a ⭐
-
-</div>
+[Portfolio](https://ahmednaser7.github.io/protofilio)
