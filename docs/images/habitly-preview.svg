@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" fill="none">
+  <defs>
+    <linearGradient id="backdrop" x1="120" y1="35" x2="785" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9F1EB"/>
+      <stop offset="1" stop-color="#D9E5DC"/>
+    </linearGradient>
+    <filter id="shadow" x="262" y="36" width="376" height="628" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="16"/>
+      <feGaussianBlur stdDeviation="18"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.1 0 0 0 0 0.17 0 0 0 0 0.12 0 0 0 0.18 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+    <clipPath id="screen">
+      <rect x="302" y="94" width="296" height="512" rx="26"/>
+    </clipPath>
+  </defs>
+  <rect width="900" height="700" rx="32" fill="url(#backdrop)"/>
+  <circle cx="158" cy="111" r="91" fill="#F5F8F3" fill-opacity=".72"/>
+  <circle cx="760" cy="573" r="129" fill="#F5F8F3" fill-opacity=".56"/>
+  <g filter="url(#shadow)">
+    <rect x="278" y="52" width="344" height="596" rx="48" fill="#202820"/>
+    <rect x="286" y="60" width="328" height="580" rx="42" fill="#111713"/>
+    <rect x="302" y="94" width="296" height="512" rx="26" fill="#FFFBFE"/>
+    <g clip-path="url(#screen)">
+      <rect x="302" y="94" width="296" height="512" fill="#FFFBFE"/>
+      <path d="M302 120C302 105.641 313.641 94 328 94H572C586.359 94 598 105.641 598 120V143H302V120Z" fill="#FFFBFE"/>
+      <text x="322" y="125" fill="#1C1B1F" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">9:41</text>
+      <path d="M546 119.5C551.523 119.5 556 115.023 556 109.5C556 103.977 551.523 99.5 546 99.5C540.477 99.5 536 103.977 536 109.5C536 115.023 540.477 119.5 546 119.5Z" fill="#DDE9DF"/>
+      <path d="M543 109.5C543 107.843 544.343 106.5 546 106.5C547.657 106.5 549 107.843 549 109.5C549 111.157 547.657 112.5 546 112.5C544.343 112.5 543 111.157 543 109.5Z" fill="#315C43"/>
+      <rect x="563" y="104" width="20" height="11" rx="3" stroke="#315C43" stroke-width="1.5"/>
+      <rect x="565.5" y="106.5" width="14" height="6" rx="1.5" fill="#315C43"/>
+      <rect x="584" y="107" width="2" height="5" rx="1" fill="#315C43"/>
+      <text x="322" y="181" fill="#1C1B1F" font-family="Arial, Helvetica, sans-serif" font-size="17">Hello Android!</text>
+      <rect x="414" y="585" width="72" height="4" rx="2" fill="#1C1B1F" fill-opacity=".68"/>
+    </g>
+    <rect x="398" y="70" width="104" height="7" rx="3.5" fill="#343B36"/>
+    <circle cx="515" cy="73.5" r="4" fill="#343B36"/>
+  </g>
+  <text x="450" y="679" text-anchor="middle" fill="#486250" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="1.5">CURRENT SCREEN PREVIEW</text>
+</svg>
