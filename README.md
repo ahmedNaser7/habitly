@@ -150,7 +150,7 @@ Habitly is being developed as a quiet alternative to crowded habit and budgeting
 | --- | --- |
 | Language | Kotlin |
 | UI | Jetpack Compose and Material 3 |
-| Architecture | Domain, data, and presentation packages |
+| Architecture | MVVM |
 | Dependency injection | Koin |
 | Navigation | Navigation Compose |
 | Serialization | kotlinx.serialization |
