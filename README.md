@@ -27,42 +27,36 @@ Habitly is being developed as a quiet alternative to crowded habit and budgeting
 
 ## Screenshots
 
-### Welcome and onboarding
+### Light theme
+
+#### Welcome and onboarding
 
 <table>
   <tr>
     <td align="center"><img src="screenshots/00.%20Splash%20Screen%20(Light).png" width="220" alt="Light splash screen" /><br /><sub>Splash screen</sub></td>
     <td align="center"><img src="screenshots/01.%20Onboarding%20(Light).png" width="220" alt="Light onboarding screen" /><br /><sub>Build calm habits</sub></td>
-    <td align="center"><img src="screenshots/01b.%20Onboarding%20%E2%80%94%20Money%20Clarity.png" width="220" alt="Money clarity onboarding" /><br /><sub>Money clarity</sub></td>
+    <td align="center"><img src="screenshots/01b.%20Onboarding%20%E2%80%94%20Money%20Clarity.png" width="220" alt="Money clarity onboarding in light theme" /><br /><sub>Money clarity</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/01c.%20Onboarding%20%E2%80%94%20Daily%20Reminders.png" width="220" alt="Daily reminders onboarding" /><br /><sub>Gentle reminders</sub></td>
-    <td align="center"><img src="screenshots/00.%20Splash%20Screen%20(Dark).png" width="220" alt="Dark splash screen" /><br /><sub>Dark splash</sub></td>
-    <td align="center"><img src="screenshots/01.%20Onboarding%20(Dark).png" width="220" alt="Dark onboarding screen" /><br /><sub>Dark onboarding</sub></td>
+    <td align="center"><img src="screenshots/01c.%20Onboarding%20%E2%80%94%20Daily%20Reminders.png" width="220" alt="Daily reminders onboarding in light theme" /><br /><sub>Gentle reminders</sub></td>
   </tr>
 </table>
 
-### Home and habits
+#### Habits
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/02.%20Home%20Dashboard%20(Light).png" width="220" alt="Light home dashboard" /><br /><sub>Home dashboard</sub></td>
+    <td align="center"><img src="screenshots/02.%20Home%20Dashboard%20(Light).png" width="220" alt="Home dashboard in light theme" /><br /><sub>Home dashboard</sub></td>
     <td align="center"><img src="screenshots/03.%20Habits%20Today%20(Light).png" width="220" alt="Today's habits in light theme" /><br /><sub>Today's habits</sub></td>
     <td align="center"><img src="screenshots/03b.%20All%20Habits%20(Light).png" width="220" alt="All habits in light theme" /><br /><sub>All habits</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/02.%20Home%20Dashboard%20(Dark).png" width="220" alt="Dark home dashboard" /><br /><sub>Home dashboard</sub></td>
-    <td align="center"><img src="screenshots/03.%20Habits%20Today%20(Dark).png" width="220" alt="Today's habits in dark theme" /><br /><sub>Today's habits</sub></td>
-    <td align="center"><img src="screenshots/05.%20Habit%20Detail%20(Light).png" width="220" alt="Habit detail" /><br /><sub>Habit detail</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="screenshots/Edit%20Habit%20(Light).png" width="220" alt="Edit habit" /><br /><sub>Edit habit</sub></td>
-    <td align="center"><img src="screenshots/05.%20Habit%20Detail%20(Dark).png" width="220" alt="Habit detail in dark theme" /><br /><sub>Progress and streaks</sub></td>
-    <td align="center"><img src="screenshots/02b.%20All%20Habits%20(Dark).png" width="220" alt="All habits in dark theme" /><br /><sub>All habits</sub></td>
+    <td align="center"><img src="screenshots/05.%20Habit%20Detail%20(Light).png" width="220" alt="Habit detail in light theme" /><br /><sub>Progress and streaks</sub></td>
+    <td align="center"><img src="screenshots/Edit%20Habit%20(Light).png" width="220" alt="Edit habit in light theme" /><br /><sub>Edit habit</sub></td>
   </tr>
 </table>
 
-### Finance
+#### Finance
 
 <table>
   <tr>
@@ -77,12 +71,63 @@ Habitly is being developed as a quiet alternative to crowded habit and budgeting
   </tr>
 </table>
 
-### Settings
+#### Settings
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/09.%20Settings%20(Light).png" width="220" alt="Settings in light theme" /><br /><sub>Light theme settings</sub></td>
-    <td align="center"><img src="screenshots/09.%20Settings%20(Dark).png" width="220" alt="Settings in dark theme" /><br /><sub>Dark theme settings</sub></td>
+    <td align="center"><img src="screenshots/09.%20Settings%20(Light).png" width="220" alt="Settings in light theme" /><br /><sub>Settings</sub></td>
+  </tr>
+</table>
+
+### Dark theme
+
+#### Welcome and onboarding
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/00.%20Splash%20Screen%20(Dark).png" width="220" alt="Dark splash screen" /><br /><sub>Splash screen</sub></td>
+    <td align="center"><img src="screenshots/01.%20Onboarding%20(Dark).png" width="220" alt="Dark onboarding screen" /><br /><sub>Build calm habits</sub></td>
+    <td align="center"><img src="screenshots/01b.%20Onboarding%20%E2%80%94%20Money%20Clarity%20(Dark).png" width="220" alt="Money clarity onboarding in dark theme" /><br /><sub>Money clarity</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/01c.%20Onboarding%20%E2%80%94%20Daily%20Reminders%20(Dark).png" width="220" alt="Daily reminders onboarding in dark theme" /><br /><sub>Gentle reminders</sub></td>
+  </tr>
+</table>
+
+#### Habits
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/02.%20Home%20Dashboard%20(Dark).png" width="220" alt="Home dashboard in dark theme" /><br /><sub>Home dashboard</sub></td>
+    <td align="center"><img src="screenshots/03.%20Habits%20Today%20(Dark).png" width="220" alt="Today's habits in dark theme" /><br /><sub>Today's habits</sub></td>
+    <td align="center"><img src="screenshots/02b.%20All%20Habits%20(Dark).png" width="220" alt="All habits in dark theme" /><br /><sub>All habits</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/05.%20Habit%20Detail%20(Dark).png" width="220" alt="Habit detail in dark theme" /><br /><sub>Progress and streaks</sub></td>
+    <td align="center"><img src="screenshots/Edit%20Habit%20(Dark).png" width="220" alt="Edit habit in dark theme" /><br /><sub>Edit habit</sub></td>
+  </tr>
+</table>
+
+#### Finance
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/02c.%20Month%20Balance%20(Dark).png" width="220" alt="Month balance in dark theme" /><br /><sub>Month balance</sub></td>
+    <td align="center"><img src="screenshots/02d.%20Add%20Entry%20%E2%80%94%20Month%20Balance%20(Dark).png" width="220" alt="Add entry in dark theme" /><br /><sub>Add entry</sub></td>
+    <td align="center"><img src="screenshots/02e.%20Add%20Income%20%E2%80%94%20Month%20Balance%20(Dark).png" width="220" alt="Add income in dark theme" /><br /><sub>Add income</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/06.%20Transactions%20(Dark).png" width="220" alt="Transactions in dark theme" /><br /><sub>Transactions</sub></td>
+    <td align="center"><img src="screenshots/07.%20Add%20Transaction%20Sheet%20(Dark).png" width="220" alt="Add transaction in dark theme" /><br /><sub>Add transaction</sub></td>
+    <td align="center"><img src="screenshots/08.%20Finance%20Summary%20(Dark).png" width="220" alt="Finance summary in dark theme" /><br /><sub>Finance summary</sub></td>
+  </tr>
+</table>
+
+#### Settings
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/09.%20Settings%20(Dark).png" width="220" alt="Settings in dark theme" /><br /><sub>Settings</sub></td>
   </tr>
 </table>
 
