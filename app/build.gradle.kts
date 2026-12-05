@@ -5,9 +5,7 @@ plugins {
 
 android {
     namespace = "com.naserdev.habitly"
-    compileSdk {
-        version = release(37)
-    }
+    compileSdk { version = release(37) }
 
     defaultConfig {
         applicationId = "com.naserdev.habitly"
@@ -37,6 +35,19 @@ android {
 }
 
 dependencies {
+    //Koin
+    implementation(libs.koin.core)
+    implementation(libs.koin.compose)
+    implementation(libs.koin.compose.viewmodel)
+    implementation(libs.koin.android)
+
+    //Nav
+    implementation(libs.navigation.compose)
+
+    //kotlinx serialization
+    implementation(libs.kotlinx.serialization.json)
+
+    // AndroidX Compose
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.compose.material3)
