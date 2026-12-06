@@ -199,6 +199,6 @@ Contributions and feature requests are welcome.
 
 ## Author
 
-**Ahmed Naser** ([`@3bnaser`](https://github.com/3bnaser))
+**Ahmed Naser** ([`ahmednaser7`](https://github.com/ahmednaser7))
 
 [Portfolio](https://ahmednaser7.github.io/protofilio)
