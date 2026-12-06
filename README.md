@@ -4,7 +4,7 @@
 
 **Calm habits. Clear money.**
 
-An Android app concept that combines habit tracking with personal finance insights in one clean, Material 3 experience.
+An Android app concept that combines habit tracking with personal finance insights in one clean.
 
 [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
@@ -72,7 +72,7 @@ A selection of five core screens is shown in both themes for a concise preview o
 | Area | Technology |
 | --- | --- |
 | Language | Kotlin |
-| UI | Jetpack Compose and Material 3 |
+| UI | Jetpack Compose |
 | Architecture | MVVM |
 | Dependency injection | Koin |
 | Navigation | Navigation Compose |
