@@ -24,6 +24,10 @@ Habitly is being developed as a quiet alternative to crowded habit and budgeting
 | Habit details and completion history | Month balance and spending overview |
 | Personalized reminders | Category-based transaction summaries |
 
+## Figma design
+
+[Explore the Habitly design in Figma](https://www.figma.com/design/7Fni99Dbw1Kl4pHqtGB6KO/Habitly?node-id=2024-2&p=f&t=bPKm4nZ9WtEZKGqp-0)
+
 ## Screenshots
 
 A selection of five core screens is shown in both themes for a concise preview of Habitly's habit-tracking and finance features.
