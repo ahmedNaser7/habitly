@@ -26,7 +26,7 @@ Habitly is being developed as a quiet alternative to crowded habit and budgeting
 
 ## Figma design
 
-[Explore the Habitly design in Figma](https://www.figma.com/design/7Fni99Dbw1Kl4pHqtGB6KO/Habitly?node-id=2024-2&p=f&t=bPKm4nZ9WtEZKGqp-0)
+[Explore the Habitly design in Figma](https://www.figma.com/design/7Fni99Dbw1Kl4pHqtGB6KO/Habitly?node-id=2024-2&t=bPKm4nZ9WtEZKGqp-1)
 
 ## Screenshots
 
