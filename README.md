@@ -65,7 +65,7 @@ A selection of five core screens is shown in both themes for a concise preview o
 - [ ] Income and expense tracking
 - [ ] Monthly totals and category summaries
 - [ ] Search and transaction filters
-- [ ] Light, dark, and system themes
+- [x] Light, dark, and system themes
 - [ ] Material You dynamic color
 - [ ] Offline-first support for habits and finance data
 - [ ] Local persistence
