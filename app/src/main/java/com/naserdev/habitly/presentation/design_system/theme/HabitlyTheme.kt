@@ -70,7 +70,7 @@ fun HabitlyTheme(
     isDarkTheme: Boolean = isSystemInDarkTheme(),
     scope: @Composable () -> Unit
 ) {
-    val habitlyColorScheme = remember {
+    val habitlyColorScheme = remember(isDarkTheme) {
         if (isDarkTheme) DarkHabitlyColor else LightHabitlyColor
     }
 
